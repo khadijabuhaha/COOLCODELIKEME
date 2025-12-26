@@ -1,0 +1,49 @@
+body{
+    background-color: rgb(223, 136, 165);
+}
+.container{
+    margin: 100px;
+}
+
+/* Circle base styles */
+.circle{
+    border-radius:50px;
+    height: 40px;
+    width: 40px;
+    margin: 20px;
+}
+/* Hover transform applied to all circles inside containers */
+.container:hover .circle{
+    transform: translateX(900px);
+}
+
+/* Individual circles with different colors and transition */
+.circle0{
+    background-color: paleturquoise;
+    transition: transform 1.5s linear;
+}
+.circle1{
+    background-color: salmon;
+    transition: transform 1.5s ease;
+
+}
+.circle2{
+    background-color: lightskyblue;
+    transition: transform 1.5s ease-in;
+}
+.circle3{
+    background-color: khaki;
+    transition: transform 1.5s ease-out;
+}
+.circle4{
+    background-color: mediumturquoise;
+    transition: transform 1.5s ease-in-out;
+}
+.circle5{
+    background-color: thistle;
+    transition: transform 1.5s cubic-bezier(0,1,.98,0);
+}
+.circle6{
+    background-color:mistyrose;
+    transition: transform 1.5s linear;
+}
